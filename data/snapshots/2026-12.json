@@ -1,0 +1,431 @@
+{
+  "source": "Livuma listing data — computed from live listings on the Livuma marketplace",
+  "attribution": "Livuma (https://livuma.com/bali-rental-prices)",
+  "currency": "IDR",
+  "methodology": "Median asking price per area; typicalRange is the 10th–90th percentile band. listings is the number of listings with a usable price (the price sample), not the total listing count. Areas with fewer than 3 priced listings in a category are excluded. Captured monthly. medianChangeVsPreviousMonthPercent is only present when the previous calendar month was captured.",
+  "latestPeriod": "2026-12",
+  "previousPeriod": "2026-11",
+  "capturedAtUtc": "2026-12-02T01:30:00.0044341",
+  "longTermRentals": [
+    {
+      "area": "Canggu",
+      "areaSlug": "canggu",
+      "listings": 230,
+      "median": 40000000.0,
+      "typicalRangeLow": 19000000.0,
+      "typicalRangeHigh": 71377200.0,
+      "medianChangeVsPreviousMonthPercent": 3.2
+    },
+    {
+      "area": "Uluwatu",
+      "areaSlug": "uluwatu",
+      "listings": 100,
+      "median": 33000000.0,
+      "typicalRangeLow": 20000000.0,
+      "typicalRangeHigh": 65000000.0,
+      "medianChangeVsPreviousMonthPercent": -5.7
+    },
+    {
+      "area": "Pererenan",
+      "areaSlug": "pererenan",
+      "listings": 71,
+      "median": 39600000.0,
+      "typicalRangeLow": 21600000.0,
+      "typicalRangeHigh": 76000000.0,
+      "medianChangeVsPreviousMonthPercent": 4.5
+    },
+    {
+      "area": "Berawa",
+      "areaSlug": "berawa",
+      "listings": 60,
+      "median": 41600000.0,
+      "typicalRangeLow": 17900000.0,
+      "typicalRangeHigh": 72526800.0,
+      "medianChangeVsPreviousMonthPercent": 8.5
+    },
+    {
+      "area": "Ubud",
+      "areaSlug": "ubud",
+      "listings": 53,
+      "median": 27000000.0,
+      "typicalRangeLow": 14000000.0,
+      "typicalRangeHigh": 58720000.0,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Seminyak",
+      "areaSlug": "seminyak",
+      "listings": 39,
+      "median": 35000000.0,
+      "typicalRangeLow": 20480000.0,
+      "typicalRangeHigh": 55880000.0,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Ungasan",
+      "areaSlug": "ungasan",
+      "listings": 37,
+      "median": 30240000.0,
+      "typicalRangeLow": 20000000.0,
+      "typicalRangeHigh": 70104000.0,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Umalas",
+      "areaSlug": "umalas",
+      "listings": 37,
+      "median": 39000000.0,
+      "typicalRangeLow": 19000000.0,
+      "typicalRangeHigh": 81864000.0,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Tumbak Bayuh",
+      "areaSlug": "tumbak-bayuh",
+      "listings": 30,
+      "median": 35320000.0,
+      "typicalRangeLow": 16863000.0,
+      "typicalRangeHigh": 55000000.0,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Tabanan",
+      "areaSlug": "tabanan",
+      "listings": 27,
+      "median": 36720000.0,
+      "typicalRangeLow": 20524000.0,
+      "typicalRangeHigh": 67600000.0,
+      "medianChangeVsPreviousMonthPercent": 13.3
+    },
+    {
+      "area": "Cemagi",
+      "areaSlug": "cemagi",
+      "listings": 25,
+      "median": 42000000.0,
+      "typicalRangeLow": 22000000.0,
+      "typicalRangeHigh": 76332000.0,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Jimbaran",
+      "areaSlug": "jimbaran",
+      "listings": 12,
+      "median": 30000000.0,
+      "typicalRangeLow": 20000000.0,
+      "typicalRangeHigh": 53500000.0,
+      "medianChangeVsPreviousMonthPercent": -7.7
+    },
+    {
+      "area": "Batu Bolong",
+      "areaSlug": "batu-bolong",
+      "listings": 11,
+      "median": 59400000.0,
+      "typicalRangeLow": 21000000.0,
+      "typicalRangeHigh": 70200000.0,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Sanur",
+      "areaSlug": "sanur",
+      "listings": 6,
+      "median": 22500000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Nusa Dua",
+      "areaSlug": "nusa-dua",
+      "listings": 5,
+      "median": 30000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Kedungu",
+      "areaSlug": "kedungu",
+      "listings": 5,
+      "median": 59400000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Legian",
+      "areaSlug": "legian",
+      "listings": 4,
+      "median": 140500000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Seseh",
+      "areaSlug": "seseh",
+      "listings": 4,
+      "median": 23999500.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": -45.5
+    }
+  ],
+  "villasForSale": [
+    {
+      "area": "Uluwatu",
+      "areaSlug": "uluwatu",
+      "listings": 27,
+      "median": 3900000000.0,
+      "typicalRangeLow": 2380000000.0,
+      "typicalRangeHigh": 6300000000.0,
+      "medianChangeVsPreviousMonthPercent": -7.1
+    },
+    {
+      "area": "Tabanan",
+      "areaSlug": "tabanan",
+      "listings": 23,
+      "median": 4650000000.0,
+      "typicalRangeLow": 1611709400.0,
+      "typicalRangeHigh": 9133800000.0,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Canggu",
+      "areaSlug": "canggu",
+      "listings": 17,
+      "median": 4900000000.0,
+      "typicalRangeLow": 1910000000.0,
+      "typicalRangeHigh": 9120000000.0,
+      "medianChangeVsPreviousMonthPercent": -13.7
+    },
+    {
+      "area": "Ungasan",
+      "areaSlug": "ungasan",
+      "listings": 14,
+      "median": 3900000000.0,
+      "typicalRangeLow": 2220000000.0,
+      "typicalRangeHigh": 6790000000.0,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Nusa Dua",
+      "areaSlug": "nusa-dua",
+      "listings": 10,
+      "median": 5025000000.0,
+      "typicalRangeLow": 2840000000.0,
+      "typicalRangeHigh": 15100000000.0,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Ubud",
+      "areaSlug": "ubud",
+      "listings": 10,
+      "median": 3575000000.0,
+      "typicalRangeLow": 1850000000.0,
+      "typicalRangeHigh": 7100000000.0,
+      "medianChangeVsPreviousMonthPercent": -22.3
+    },
+    {
+      "area": "Kedungu",
+      "areaSlug": "kedungu",
+      "listings": 9,
+      "median": 5818000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Jimbaran",
+      "areaSlug": "jimbaran",
+      "listings": 8,
+      "median": 2725000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": -30.1
+    },
+    {
+      "area": "Sanur",
+      "areaSlug": "sanur",
+      "listings": 8,
+      "median": 3922500000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": -7.8
+    },
+    {
+      "area": "Umalas",
+      "areaSlug": "umalas",
+      "listings": 7,
+      "median": 8500000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Cemagi",
+      "areaSlug": "cemagi",
+      "listings": 7,
+      "median": 5500000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": -8.3
+    },
+    {
+      "area": "Berawa",
+      "areaSlug": "berawa",
+      "listings": 6,
+      "median": 4825000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": 0
+    },
+    {
+      "area": "Tumbak Bayuh",
+      "areaSlug": "tumbak-bayuh",
+      "listings": 5,
+      "median": 4300000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": null
+    },
+    {
+      "area": "Pererenan",
+      "areaSlug": "pererenan",
+      "listings": 4,
+      "median": 16050000000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": 27.4
+    },
+    {
+      "area": "Seminyak",
+      "areaSlug": "seminyak",
+      "listings": 4,
+      "median": 4637500000.0,
+      "typicalRangeLow": null,
+      "typicalRangeHigh": null,
+      "medianChangeVsPreviousMonthPercent": -9.1
+    }
+  ],
+  "history": {
+    "periods": [
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "medianMonthlyRentByArea": {
+      "jimbaran": {
+        "2026-10": 33500000.0,
+        "2026-09": 34000000.0,
+        "2026-08": 30000000.0,
+        "2026-12": 30000000.0,
+        "2026-11": 32500000.0
+      },
+      "legian": {
+        "2026-12": 140500000.0,
+        "2026-08": 42800000.0,
+        "2026-09": 140500000.0,
+        "2026-10": 140500000.0,
+        "2026-11": 140500000.0
+      },
+      "cemagi": {
+        "2026-09": 35000000.0,
+        "2026-10": 40000000.0,
+        "2026-12": 42000000.0,
+        "2026-11": 42000000.0
+      },
+      "nusa-dua": {
+        "2026-10": 30000000.0,
+        "2026-08": 28000000.0,
+        "2026-09": 28000000.0,
+        "2026-12": 30000000.0,
+        "2026-11": 30000000.0
+      },
+      "seminyak": {
+        "2026-11": 35000000.0,
+        "2026-10": 35000000.0,
+        "2026-12": 35000000.0,
+        "2026-08": 42800000.0,
+        "2026-09": 35000000.0
+      },
+      "pererenan": {
+        "2026-11": 37900000.0,
+        "2026-12": 39600000.0,
+        "2026-10": 37900000.0,
+        "2026-09": 38000000.0,
+        "2026-08": 43000000.0
+      },
+      "sanur": {
+        "2026-12": 22500000.0,
+        "2026-10": 22500000.0,
+        "2026-09": 22500000.0,
+        "2026-08": 28080000.0,
+        "2026-11": 22500000.0
+      },
+      "tabanan": {
+        "2026-09": 33500000.0,
+        "2026-08": 37000000.0,
+        "2026-10": 32500000.0,
+        "2026-11": 32400000.0,
+        "2026-12": 36720000.0
+      },
+      "canggu": {
+        "2026-09": 43200000.0,
+        "2026-11": 38772000.0,
+        "2026-10": 41040000.0,
+        "2026-08": 43000000.0,
+        "2026-12": 40000000.0
+      },
+      "ubud": {
+        "2026-12": 27000000.0,
+        "2026-10": 30000000.0,
+        "2026-09": 36720000.0,
+        "2026-08": 43600000.0,
+        "2026-11": 27000000.0
+      },
+      "seseh": {
+        "2026-11": 44000000.0,
+        "2026-10": 44000000.0,
+        "2026-09": 44000000.0,
+        "2026-12": 23999500.0
+      },
+      "tumbak-bayuh": {
+        "2026-12": 35320000.0
+      },
+      "berawa": {
+        "2026-11": 38340000.0,
+        "2026-08": 43000000.0,
+        "2026-09": 45000000.0,
+        "2026-12": 41600000.0,
+        "2026-10": 45000000.0
+      },
+      "uluwatu": {
+        "2026-09": 35320000.0,
+        "2026-10": 38000000.0,
+        "2026-11": 35000000.0,
+        "2026-12": 33000000.0,
+        "2026-08": 38000000.0
+      },
+      "ungasan": {
+        "2026-12": 30240000.0
+      },
+      "kuta": {
+        "2026-08": 40000000.0
+      },
+      "denpasar": {
+        "2026-08": 41250000.0
+      },
+      "batu-bolong": {
+        "2026-12": 59400000.0
+      },
+      "umalas": {
+        "2026-12": 39000000.0
+      },
+      "kedungu": {
+        "2026-12": 59400000.0
+      }
+    }
+  }
+}
